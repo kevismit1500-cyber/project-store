@@ -16,3 +16,8 @@ venv/
 Thumbs.db
 desktop.ini
 .DS_Store
+
+# Terraform
+.terraform/
+*.tfstate
+*.tfstate.*
