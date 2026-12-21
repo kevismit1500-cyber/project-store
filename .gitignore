@@ -1,4 +1,5 @@
 # .gitignore: files Git should never add to this repo
+site/version.txt
 
 # Keys, passwords and other secrets
 .env
